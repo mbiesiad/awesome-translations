@@ -38,6 +38,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Lokalise](https://lokalise.com/) - Translation platform for developers.
 - [Locize](https://locize.com/) - Proprietary translation platform.
 - [Shipi18n](https://shipi18n.com/) - Translation API for developers with i18next support, placeholder preservation, and translation memory.
+- [JiffyLang](https://jiffylang.com) - AI website translation with one line of code, SEO-ready localized URLs, hreflang and a WordPress plugin.
 - [LRM](https://github.com/nickprotop/LocalizationManager) - Self-hosted CLI/TUI localization manager supporting .resx and JSON (i18next) with multiple translation providers including free options.
 
 ### Project management
