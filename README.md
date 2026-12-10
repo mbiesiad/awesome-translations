@@ -76,6 +76,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Amazon Translate](https://aws.amazon.com/translate/) - A neural machine translation service.
 - [ModernMT](https://www.modernmt.com/) - A self-learning machine translation service that improves from user corrections as user keep using it.
 - [Microsoft Translator](https://translator.microsoft.com/) - A multilingual machine translation cloud service provided by Microsoft.
+- [SubLingo](https://sublingo.cc) - Web app that translates SRT, VTT and ASS/SSA subtitle files with AI, keeping timecodes and ASS styling, with optional bilingual output.
 
 ### Libraries and tools for developers
 
