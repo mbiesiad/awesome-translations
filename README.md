@@ -61,6 +61,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [LibreTranslate](https://github.com/uav4geo/LibreTranslate) - 100% Self-Hosted web app to translate text, based on Argos Translate.
 
 ### Translation software
+- [Eddocu](https://eddocu.com/) - Offline-first PDF, DOCX, and PPTX editor with layout-preserving in-place editing, OCR, 40-language UI, and AI document translation across desktop, mobile, and [web](https://eddocu.com/doc).
 - [OmegaT](https://omegat.org/) - Free translation memory / CAT software that works on Windows, macOS and Linux.
 - [Argos Translate](https://github.com/argosopentech/argos-translate) - Completely open source offline translation app written in Python and based on OpenNMT. It can also be used as a Python library.
 - [Fink](https://inlang.com/m/tdozzpar) - Translation editor / CAT software with no-code setup and repository-based operation.
