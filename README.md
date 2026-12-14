@@ -67,6 +67,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Project Fluent](https://projectfluent.org) - Asymetric translations (eg. gender variations) for localization.
 
 ## Tools
+- [Word Ladder](https://getwordladder.com/word-ladder-solver) - Free 5-language (English, Spanish, German, French, Portuguese) browser word-graph BFS solver and daily lexical transformation puzzle ([MIT solver](https://github.com/soler-yang/word-ladder-bfs-solver)).
 
 ### Automatic translation for end users
 - [Bergamot](https://github.com/browsermt) - Client-side translation in the browser.
