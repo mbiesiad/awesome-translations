@@ -137,6 +137,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [ModernMT](https://www.modernmt.com/) - A self-learning machine translation service that improves from user corrections as user keep using it.
 - [AutoML Translation Documentation](https://cloud.google.com/translate/automl/docs) - A documentation of AutoML Translation from Google.
 - [Microsoft Translator](https://translator.microsoft.com/) - A multilingual machine translation cloud service provided by Microsoft.
+- [TwinRead](https://twinread.cloud/en/pubmed-reading#pmid=32678530) - A Chrome extension for reading PubMed abstracts and PubMed Central articles with the original text alongside a translation, including Vietnamese.
 
 ## Contributing
 
