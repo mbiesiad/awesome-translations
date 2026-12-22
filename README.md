@@ -130,6 +130,8 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [What is 'hreflang'?](https://simplelocalize.io/blog/posts/what-is-hreflang/) - What is `hreflang` attribute and how it can affect your SERP.
 - [Globalization and localization in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-6.0) - Article about Globalization and localization in ASP.NET Core.
 
+- [Korea Launch Checklist](https://github.com/willowform-studio/korea-launch-checklist) - Free checklist for shipping an app or SaaS to South Korea: Korean honorifics and UX writing, name/address/phone forms, Kakao and Naver login, Korean payment methods, PIPA consent, and app-store requirements. CC BY 4.0.
+
 ### Understanding computer-assisted translation
 - [Computer-assisted translation](https://en.wikipedia.org/wiki/Computer-assisted_translation) - CAT (computer-aided translation) tools are typically understood to mean programs that specifically facilitate the actual translation process. This article describe: translation memory software, language search-engine software, terminology management software, alignment software, interactive machine translation, augmented translation.
 
