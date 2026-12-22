@@ -87,6 +87,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Ruby I18n](https://guides.rubyonrails.org/i18n.html) - Rails internationalization (i18n) API.
 - [Quasar I18n](https://quasar.dev/options/app-internationalization) - App internationalization (i18n) in Quasar framework.
 - [Vue I18n](https://kazupon.github.io/vue-i18n/) - Internationalization plugin for Vue.js.
+- [MultiLipi Free Tools](https://multilipi.com/tools) - Suite of 10+ free localization, hreflang, Schema.org, technical SEO, and AI/GEO tools for multilingual websites.
 - [i18n Ally](https://github.com/antfu/i18n-ally) - Extension for VSCode, all in one about i18n.
 - [Translate](https://github.com/translate/translate) - A set of software and documentation designed to help make the lives of localizers both more productive and less frustrating.
 - [Python-i18n](https://pypi.org/project/python-i18n/) - Python internationalization (i18n) package.
