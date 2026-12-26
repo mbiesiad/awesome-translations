@@ -104,6 +104,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [SwiftGoogleTranslate](https://github.com/maximbilan/SwiftGoogleTranslate) - A framework to use cloud translation API by Google in Swift.
 - [attranslate](https://github.com/fkirc/attranslate) - A tool for semi-automated translations of cross-platform apps or websites.
 - [AutoML Translation Documentation](https://cloud.google.com/translate/automl/docs) - AutoML Translation by Google.
+- [FAS Vietnamese API](https://faslocalize.com/developers) - Translation API from 50+ languages into Vietnamese, with glossary support and an audit of every line against cited Vietnamese writing rules.
 
 ### Other tools
 - [npm i18n](https://www.npmjs.com/package/i18n) - Lightweight simple translation module with dynamic json storage.
