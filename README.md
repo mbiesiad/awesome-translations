@@ -76,6 +76,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Amazon Translate](https://aws.amazon.com/translate/) - A neural machine translation service.
 - [ModernMT](https://www.modernmt.com/) - A self-learning machine translation service that improves from user corrections as user keep using it.
 - [Microsoft Translator](https://translator.microsoft.com/) - A multilingual machine translation cloud service provided by Microsoft.
+- [OmniDoc](https://omnidoc.top/) - AI document translator and PDF/Office workspace supporting 259 languages and 22 formats with layout preservation, unlimited monthly free web translation, OpenAPI 3.1, and a 56-tool MIT MCP server.
 
 ### Libraries and tools for developers
 
