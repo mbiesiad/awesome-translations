@@ -99,6 +99,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Localizejs](https://localizejs.com/) - Translations for websites and applications to new languages and streamline translation workflow.
 - [ParaglideJS](https://inlang.com/m/gerre34r) - Synchronous, typesafe and lightweight i18n library.
 - [sphinx-intl](https://github.com/sphinx-doc/sphinx-intl) - A Sphinx utility that make it easy to translate and to apply translations.
+- [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization library for Blood: MessageFormat 2, collation and locale-aware formatting.
 
 ### Machine translation for developers
 - [SwiftGoogleTranslate](https://github.com/maximbilan/SwiftGoogleTranslate) - A framework to use cloud translation API by Google in Swift.
