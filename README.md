@@ -83,6 +83,7 @@ This list contains tools, books, articles, blogs, courses and everything related
 - [Translator](https://github.com/UlionTse/translators) - A translator library based on the translation interface of Google, Yandex, Microsoft (Bing), Baidu, Alibaba, Tencent, NetEase (Youdao), Sogou, Deepl, etc.
 - [I18next](https://www.i18next.com/) - Internationalization-framework written in and for JavaScript.
 - [react-i18next](https://react.i18next.com/) - Powerful internationalization framework for React / React Native which is based on i18next.
+- [FreeKitHub Batch Translator](https://freekithub.com/en/text/batch-translator/) - Free, privacy-first browser tool for batch translating structured JSON i18n files and SRT/VTT subtitles with placeholder validation and local Chrome Translator API / BYOK support.
 - [MDN i18n](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n) - Functions to internationalize your browser extension. You can use these APIs to get localized strings from locale files packaged with your extension.
 - [Ruby I18n](https://guides.rubyonrails.org/i18n.html) - Rails internationalization (i18n) API.
 - [Quasar I18n](https://quasar.dev/options/app-internationalization) - App internationalization (i18n) in Quasar framework.
